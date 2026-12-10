@@ -21,11 +21,11 @@ head:
       - https://media4.giphy.com
       - https://media.giphy.com
       - https://github.githubassets.com
+    # Scripts: keep this list short. Every host here can run code on every page.
+    # Chart.js and the other libraries are served from this site (assets/vendors).
     script-src:
       - https://www.google.com
       - https://www.gstatic.com
-      - https://script.google.com
-      - https://cdn.jsdelivr.net
       - https://cdnjs.cloudflare.com
       - https://giscus.app
       - https://disqus.com
@@ -45,7 +45,7 @@ head:
       id: "" # tracking id, e.g. "UA-200341029-1"
     apps_script:
       url: # Web app URL, e.g. "https://script.google.com/macros/s/AKfy.../exec"
-    # DEPRECATED (v1.0.4): use "head.captcha" below. Still honored when
+    # DEPRECATED (v1.1.0): use "head.captcha" below. Still honored when
     # "head.captcha.provider" is empty (old reCAPTCHA v2 checkbox).
     recaptcha:
       pubkey:
