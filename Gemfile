@@ -1,15 +1,11 @@
 source "https://rubygems.org"
 
-gem "rubyzip", "~> 2.3"
-
-group :jekyll_plugins do
-  gem "jekyll-polyglot", "~> 1.14"
-end
+gem "rubyzip", "~> 2.3", require: "zip"
 
 if ENV["RAWFEED_DEV_PATH"] && File.directory?(ENV["RAWFEED_DEV_PATH"])
   gem "rawfeed", path: ENV["RAWFEED_DEV_PATH"]
 else
-  gem "rawfeed", "~> 1.1"
+  gem "rawfeed", "~> 1.2"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
