@@ -65,6 +65,17 @@ exclude:
   - Gemfile.lock
   - README.md
 
+  # project tooling: not part of the published site
+  - Dockerfile
+  - docker-compose.yml
+  - Rakefile
+  - package.json
+  - package-lock.json
+  - setup.sh
+  - tools
+  - "backup-*.zip"
+  - "rawfeed-backup-*"
+
   # files below: developer mode
   - node_modules
   - docs
