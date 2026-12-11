@@ -1,81 +1,40 @@
 # frozen_string_literal: true
 
-require "colorize"
+# Rake tasks for the rawfeed commands. Each one runs the same code as `bundle exec rawfeed <command>`,
+# so they never drift from the CLI. For commands with options, use npm (`npm run <command> -- <options>`)
+# or bin/rawfeed.
 require "rawfeed"
 
-# create
+RAWFEED_TASKS = {
+  "create:draft" => "Create a draft for a post",
+  "create:page" => "Create a page",
+  "create:pixel" => "Create a pixel",
+  "post:draft" => "Move a draft to the posts",
+  "list:posts" => "List the posts",
+  "restore:resume" => "Restore the resume page",
+  "restore:donate" => "Restore the donation page",
+  "restore:contact" => "Restore the contact page",
+  "restore:licenses" => "Restore the licenses page",
+  "home:about" => "Set the home page as the about page",
+  "home:blog" => "Set the home page as the blog",
+  "blog:enable" => "Enable the blog",
+  "blog:disable" => "Disable the blog",
+  "pixels:enable" => "Enable the pixels",
+  "pixels:disable" => "Disable the pixels",
+  "ai:status" => "Show which AI agents are installed and logged in"
+}.freeze
+
+RAWFEED_TASKS.each do |command, description|
+  space, name = command.split(":")
+  namespace space do
+    desc description
+    task name do
+      Rawfeed::CLI.run([command])
+    end
+  end
+end
+
+# Older name of restore:resume.
 namespace :create do
-  desc "Create new draft"
-  task :draft do
-    Rawfeed::Draft.draft_create
-  end
-
-  desc "Create new pixel"
-  task :pixel do
-    Rawfeed::Pixel.pixel_create
-  end
-
-  desc "Create new page"
-  task :page do
-    Rawfeed::Page.page_create
-  end
-
-  desc "Create resume"
-  task :resume do
-    Rawfeed::Resume.resume_create
-  end
-end
-
-# home
-namespace :home do
-  desc "Home page changed to 'about'"
-  task :about do
-    Rawfeed::Layout.home_about(true)
-  end
-  desc "Home page changed to 'blog'"
-  task :blog do
-    Rawfeed::Layout.home_blog
-  end
-end
-
-# post
-namespace :post do
-  desc "Move posts"
-  task :draft do
-    Rawfeed::Post.post
-  end
-end
-
-# blog
-namespace :blog do
-  desc "Enable/Disable blog"
-  task :disable do
-    Rawfeed::Layout.change_yml("defaults", "published", false, "_posts")
-    Rawfeed::Layout.change_yml("pagination", "enabled", false)
-    Rawfeed::Layout.home_about(false)
-    Rawfeed::Layout.blog_index(false)
-    Rawfeed::Layout.tags_index(false)
-    puts "The blog has been disabled!".green
-  end
-  task :enable do
-    Rawfeed::Layout.change_yml("defaults", "published", true, "_posts")
-    Rawfeed::Layout.change_yml("pagination", "enabled", true)
-    Rawfeed::Layout.home_about(false)
-    Rawfeed::Layout.blog_index(true)
-    Rawfeed::Layout.tags_index(true)
-    puts "The blog has been enabled!".green
-  end
-end
-
-# pixels
-namespace :pixels do
-  desc "Enable/Disable pixels"
-  task :disable do
-    Rawfeed::Layout.pixels_index(false)
-    puts "The pixels has been disabled!".green
-  end
-  task :enable do
-    Rawfeed::Layout.pixels_index(true)
-    puts "The pixels has been enabled!".green
-  end
+  task resume: "restore:resume"
 end

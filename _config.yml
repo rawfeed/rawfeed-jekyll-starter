@@ -72,7 +72,7 @@ exclude:
   - package.json
   - package-lock.json
   - setup.sh
-  - tools
+  - bin
   - "backup-*.zip"
   - "rawfeed-backup-*"
 

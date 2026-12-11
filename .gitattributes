@@ -1,11 +1,12 @@
 # Forces all text files in the repository to use LF.
 * text=auto eol=lf
+# Windows batch files need CRLF.
+*.cmd text eol=crlf
 
 .bundle/** linguist-vendored
 .vscode/** linguist-vendored
 .github/** linguist-vendored
 .devcontainer/** linguist-vendored
-tools/** linguist-vendored
 
 *.js linguist-vendored
 *.sh linguist-vendored
