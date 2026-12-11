@@ -6,7 +6,8 @@
     },
     "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
     "forwardPorts": [
-        4000
+        4000,
+        35729
     ],
     "postCreateCommand": "npm install",
     "customizations": {
