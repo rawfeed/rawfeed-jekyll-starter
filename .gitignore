@@ -7,8 +7,13 @@ _site/
 .jekyll-cache/
 .jekyll-metadata/
 node_modules/
+vendor/
+tmp/
+
+# Backups made by `rawfeed backup` and by the blog/pixels/home commands
+backup-*.zip
 
 ~*
 *.Identifier
-.bak
+*.bak
 *.gem
