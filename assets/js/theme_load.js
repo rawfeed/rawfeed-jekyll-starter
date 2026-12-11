@@ -1,1 +1,1 @@
-!function(){const t=localStorage.getItem("theme")||"light";document.documentElement.setAttribute("data-theme",t)}();
+!function(){let t=null;try{t=localStorage.getItem("theme")}catch(a){}const e=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme","dark"===t||"light"===t?t:e)}();
