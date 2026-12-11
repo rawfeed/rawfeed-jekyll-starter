@@ -5,7 +5,7 @@ gem "rubyzip", "~> 2.3", require: "zip"
 if ENV["RAWFEED_DEV_PATH"] && File.directory?(ENV["RAWFEED_DEV_PATH"])
   gem "rawfeed", path: ENV["RAWFEED_DEV_PATH"]
 else
-  gem "rawfeed", "~> 1.4"
+  gem "rawfeed", "~> 1.5"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
