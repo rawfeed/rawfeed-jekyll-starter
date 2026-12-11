@@ -1,6 +1,6 @@
 {
   "name": "rawfeed",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "private": true,
   "description": "npm command aliases for the Rawfeed Jekyll Ruby CLI",
   "scripts": {
@@ -16,6 +16,7 @@
     "create:pixel": "bundle exec rawfeed create:pixel",
     "post:draft": "bundle exec rawfeed post:draft",
     "lang:add": "bundle exec rawfeed lang:add",
+    "lang:rm": "bundle exec rawfeed lang:rm",
     "translate": "bundle exec rawfeed translate",
     "blog:translate": "bundle exec rawfeed blog:translate",
     "page:translate": "bundle exec rawfeed page:translate",

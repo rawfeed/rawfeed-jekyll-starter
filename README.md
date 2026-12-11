@@ -5,6 +5,22 @@ A starter project for [Rawfeed](https://rawfeed.github.io/rawfeed-jekyll) — a 
 Access the official installation and usage page at:
 [https://rawfeed.github.io/rawfeed-jekyll](https://rawfeed.github.io/rawfeed-jekyll)
 
+## Commands
+
+Run the rawfeed commands with npm or with `bin/rawfeed`:
+
+```bash
+npm run build
+npm run config:translate -- -a codex -m gpt-6.1-terra -e low   # options after --
+bin/rawfeed config:translate -a codex -m gpt-6.1-terra -e low   # the same, without --
+```
+
+On Windows, use `bin\rawfeed` (it runs `bin\rawfeed.cmd`).
+
+npm reads the options written before `--` as its own and stops (for example `Invalid abbreviated flag "--e"`),
+so options for rawfeed always go after `--`. `bin/rawfeed` passes everything to `bundle exec rawfeed`.
+Run `npm run help` for the list of commands.
+
 ## Translating with AI
 
 With more than one language (`npm run lang:add pt-br`), the posts, pages and interface texts of the default

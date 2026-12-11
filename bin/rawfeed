@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+# Runs the rawfeed CLI with the gems of this project. Options go straight to rawfeed, without the
+# `--` that npm needs:
+#   bin/rawfeed config:translate -a codex -m gpt-6.1-terra -e low
+exec bundle exec rawfeed "$@"
