@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="/feed.xml" rel="self" type="application/atom+xml" /><link href="/" rel="alternate" type="text/html" /><updated>2026-06-26T04:11:35+00:00</updated><id>/feed.xml</id><entry><title type="html">Content styles and Codeblocks - Demonstration in the post</title><link href="/blog/content-styles-and-codeblocks/" rel="alternate" type="text/html" title="Content styles and Codeblocks - Demonstration in the post" /><published>2025-10-04T20:09:18+00:00</published><updated>2025-10-04T20:09:18+00:00</updated><id>/blog/content-styles-and-codeblocks</id><content type="html" xml:base="/blog/content-styles-and-codeblocks/"><![CDATA[<blockquote>
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="/feed.xml" rel="self" type="application/atom+xml" /><link href="/" rel="alternate" type="text/html" /><updated>2026-12-11T02:25:09+00:00</updated><id>/feed.xml</id><entry><title type="html">Content styles and Codeblocks - Demonstration in the post</title><link href="/blog/content-styles-and-codeblocks/" rel="alternate" type="text/html" title="Content styles and Codeblocks - Demonstration in the post" /><published>2025-10-04T20:09:18+00:00</published><updated>2025-10-04T20:09:18+00:00</updated><id>/blog/content-styles-and-codeblocks</id><content type="html" xml:base="/blog/content-styles-and-codeblocks/"><![CDATA[<blockquote>
   <p>Note: This post create with command: <code class="language-plaintext highlighter-rouge">bundle exec rawfeed create:draft</code>
 And then using the: <code class="language-plaintext highlighter-rouge">bundle exec rawfeed post:draft</code></p>
 </blockquote>
@@ -170,7 +170,7 @@ And then using the: <code class="language-plaintext highlighter-rouge">bundle ex
   <iframe src="https://www.youtube.com/embed/xHusjrb_34A?si=th-S_gaVdKqtrJjj" title="Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
   </iframe>
   <noscript>
-    <p>The video is not available for embedding. Watch it on <a href="https://www.youtube.com/embed/xHusjrb_34A?si=th-S_gaVdKqtrJjj" target="_blank">YouTube</a>.
+    <p>The video is not available for embedding. Watch it on <a href="https://www.youtube.com/embed/xHusjrb_34A?si=th-S_gaVdKqtrJjj" target="_blank" rel="noopener noreferrer">YouTube</a>.
     </p>
   </noscript>
 </div>
@@ -230,12 +230,12 @@ And then using the: <code class="language-plaintext highlighter-rouge">bundle ex
 <canvas class="chart" id="chart-sales" data-label="Sales" data-type="bar" data-labels="January,February,March,April,May" data-data="10,13,20,25,50" data-color="#00bfffff">
 </canvas>
 
-<script>if(!window.Chart){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/chart.js';document.head.appendChild(s);}</script>
+<script src="/assets/js/chart-loader.js" data-src="/assets/vendors/chartjs-4.4.1/chart.umd.js" defer=""></script>
 
 <h1 id="socials-networks-links">Socials networks links</h1>
 
 <div class="container socials">
-  <div class="row"><div class="col-sm d-flex justify-content-center" style="padding: 0 !important;"><a class="socials-link" title="github" href="https://github.com/rawfeed/rawfeed-jekyll" target="_blank">github</a><strong class="separator">⨟</strong><a class="socials-link" title="rubygems" href="https://rubygems.org/gems/rawfeed" target="_blank">rubygems</a><strong class="separator">⨟</strong></div>
+  <div class="row"><div class="col-sm d-flex justify-content-center" style="padding: 0 !important;"><a class="socials-link" title="github" href="https://github.com/rawfeed/rawfeed-jekyll" target="_blank" rel="noopener noreferrer">github</a><strong class="separator">⨟</strong><a class="socials-link" title="rubygems" href="https://rubygems.org/gems/rawfeed" target="_blank" rel="noopener noreferrer">rubygems</a><strong class="separator">⨟</strong></div>
 
   </div>
 </div>
@@ -722,12 +722,12 @@ And then using the: <code class="language-plaintext highlighter-rouge">bundle ex
 <canvas class="chart" id="chart-sales" data-label="Sales" data-type="bar" data-labels="January,February,March,April,May" data-data="10,13,20,25,50" data-color="#3c7052ff">
 </canvas>
 
-<script>if(!window.Chart){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/chart.js';document.head.appendChild(s);}</script>
+<script src="/assets/js/chart-loader.js" data-src="/assets/vendors/chartjs-4.4.1/chart.umd.js" defer=""></script>
 
 <h1 id="socials-networks-links">Socials networks links</h1>
 
 <div class="container socials">
-  <div class="row"><div class="col-sm d-flex justify-content-center" style="padding: 0 !important;"><a class="socials-link" title="github" href="https://github.com/rawfeed/rawfeed-jekyll" target="_blank">github</a><strong class="separator">⨟</strong><a class="socials-link" title="rubygems" href="https://rubygems.org/gems/rawfeed" target="_blank">rubygems</a><strong class="separator">⨟</strong></div>
+  <div class="row"><div class="col-sm d-flex justify-content-center" style="padding: 0 !important;"><a class="socials-link" title="github" href="https://github.com/rawfeed/rawfeed-jekyll" target="_blank" rel="noopener noreferrer">github</a><strong class="separator">⨟</strong><a class="socials-link" title="rubygems" href="https://rubygems.org/gems/rawfeed" target="_blank" rel="noopener noreferrer">rubygems</a><strong class="separator">⨟</strong></div>
 
   </div>
 </div>]]></content><author><name>William Canin</name></author><category term="example" /><category term="style" /><category term="include" /><category term="chart" /><summary type="html"><![CDATA[This post demonstrates post content styles]]></summary></entry><entry><title type="html">Welcome to Jekyll!</title><link href="/blog/welcome-to-jekyll/" rel="alternate" type="text/html" title="Welcome to Jekyll!" /><published>2025-09-20T19:36:34+00:00</published><updated>2025-09-20T19:36:34+00:00</updated><id>/blog/welcome-to-jekyll</id><content type="html" xml:base="/blog/welcome-to-jekyll/"><![CDATA[<p>You’ll find this post in your <code class="language-plaintext highlighter-rouge">_posts</code> directory. Go ahead and edit it and re-build the site to see your changes. You can rebuild the site in many different ways, but the most common way is to run <code class="language-plaintext highlighter-rouge">jekyll serve</code>, which launches a web server and auto-regenerates your site when a file is updated.</p>

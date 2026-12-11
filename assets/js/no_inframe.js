@@ -1,1 +1,1 @@
-window.top!==window.self&&(window.top.location=window.self.location);
+!function(){if(window.top!==window.self){document.documentElement.style.display="none";try{window.top.location=window.self.location}catch(o){}}}();
