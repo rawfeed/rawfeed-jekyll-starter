@@ -29,6 +29,12 @@ jobs:
         with:
           node-version: '20'
 
+      # `npm run build` ends with `rawfeed minify`, which optimizes the images with ImageMagick.
+      - name: Install ImageMagick
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick
+
       - name: Install dependencies
         run: |
           bundle install
