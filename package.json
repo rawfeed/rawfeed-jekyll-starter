@@ -1,6 +1,6 @@
 {
   "name": "rawfeed",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "private": true,
   "description": "npm command aliases for the Rawfeed Jekyll Ruby CLI",
   "scripts": {
