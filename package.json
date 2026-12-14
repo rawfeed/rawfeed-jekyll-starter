@@ -1,16 +1,14 @@
 {
-  "name": "rawfeed",
-  "version": "1.5.0",
+  "name": "rawfeed-jekyll",
   "private": true,
-  "description": "npm command aliases for the Rawfeed Jekyll Ruby CLI",
   "scripts": {
     "install": "bundle install",
     "help": "bundle exec rawfeed help",
     "version": "bundle exec rawfeed --version",
     "rawfeed": "bundle exec rawfeed",
     "new": "bundle exec rawfeed new",
-    "serve": "bundle exec rawfeed clean --all && bundle exec rawfeed serve --host 127.0.0.1 --port 4000 --drafts --livereload",
-    "build": "bundle exec rawfeed clean --all && bundle exec rawfeed build && bundle exec rawfeed minify",
+    "serve": "bundle exec rawfeed serve",
+    "build": "bundle exec rawfeed build",
     "create:draft": "bundle exec rawfeed create:draft",
     "create:page": "bundle exec rawfeed create:page",
     "create:pixel": "bundle exec rawfeed create:pixel",
@@ -38,10 +36,13 @@
     "minify": "bundle exec rawfeed minify",
     "backup": "bundle exec rawfeed backup",
     "clean": "bundle exec rawfeed clean",
-    "clean:cache": "bundle exec rawfeed clean --cache",
-    "clean:all": "bundle exec rawfeed clean --all"
-  },
-  "repository": "git+https://github.com/rawfeed/rawfeed-jekyll-starter.git",
-  "license": "MIT",
-  "homepage": "https://rawfeed.github.io/rawfeed-jekyll"
+    "clean:cache": "bundle exec rawfeed clean:cache",
+    "clean:all": "bundle exec rawfeed clean:all",
+    "preview": "bundle exec rawfeed preview",
+    "doctor": "bundle exec rawfeed doctor",
+    "headers": "bundle exec rawfeed headers",
+    "test": "bundle exec rawfeed test",
+    "post:list": "bundle exec rawfeed post:list",
+    "jekyll": "bundle exec rawfeed jekyll"
+  }
 }

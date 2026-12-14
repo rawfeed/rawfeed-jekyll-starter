@@ -18,7 +18,6 @@ build_job:
   script:
     - apt-get update && apt-get install -y imagemagick nodejs npm
     - bundle config set --local path '.bundle-cache'
-    - bundle install
     - npm install
     - npm run build
   artifacts:

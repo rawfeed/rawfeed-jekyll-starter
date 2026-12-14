@@ -5,14 +5,15 @@ navbar:
   width: 920 # default: 920
   skip_link: "Skip to content" # keyboard "skip to content" link
   theme_toggle: "Toggle light/dark theme" # accessible name of the theme button
-  theme_dark: "dark"
-  theme_light: "light"
+  theme_dark: "blackout"
+  theme_light: "flashbang"
   # label of the language selector (shown only with two or more languages)
   language:
     label: Language
   # your website image or logo
   avatar:
-    mark: "{~}" # leave empty to display the configured front images
+    mark: ""
+    shape: hexagon # square or hexagon
     open: true
     flip: true
     label: "Open the avatar picture" # accessible name of the avatar when it opens the modal

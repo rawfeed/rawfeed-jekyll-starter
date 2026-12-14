@@ -11,6 +11,7 @@ RAWFEED_TASKS = {
   "create:pixel" => "Create a pixel",
   "post:draft" => "Move a draft to the posts",
   "list:posts" => "List the posts",
+  "post:list" => "List the posts",
   "restore:resume" => "Restore the resume page",
   "restore:donate" => "Restore the donation page",
   "restore:contact" => "Restore the contact page",

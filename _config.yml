@@ -62,23 +62,20 @@ sass:
 exclude:
   - .bundle-cache
   - Gemfile
+  - Rakefile
   - Gemfile.lock
   - README.md
-
-  # project tooling: not part of the published site
-  - Dockerfile
-  - docker-compose.yml
-  - Rakefile
-  - package.json
-  - package-lock.json
-  - setup.sh
-  - bin
-  - "backup-*.zip"
-  - "rawfeed-backup-*"
+  - RELEASE_CHECKLIST.md
+  - CHANGELOG.md
+  - CONTRIBUTING.md
 
   # files below: developer mode
+  - package.json
+  - package-lock.json
+  - DEVELOPMENT.md
   - node_modules
   - docs
+  - spec
   - exe
   - rawfeed.gemspec
   - CODE_OF_CONDUCT.md
@@ -86,3 +83,10 @@ exclude:
   - tmp
   - lib
   - pkg
+  - Dockerfile
+  - docker-compose.yml
+  - cliff.toml
+  - "backup-*.zip"
+  - setup.sh
+  - bin
+  - "rawfeed-backup-*"
